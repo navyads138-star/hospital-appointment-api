@@ -3,7 +3,6 @@ node_modules/
 /generated/prisma
 dist/
 
-# Local AI tooling
 .agents/
 .claude/
 .windsurf/
