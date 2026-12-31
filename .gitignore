@@ -1,0 +1,10 @@
+node_modules/
+.env
+/generated/prisma
+dist/
+
+# Local AI tooling
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
